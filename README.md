@@ -51,7 +51,7 @@ These are planned learning projects. Each repository will grow as I design, buil
 | 07 | [Online Grocery Shopping App](https://github.com/Sumanakhan008/online-grocery-shopping-app) | A product catalogue, shopping cart, and demo checkout | Planned |
 | 08 | [Online Quiz Application](https://github.com/Sumanakhan008/online-quiz-application) | Interactive quizzes with scoring and feedback | Planned |
 | 09 | [Personal Notes & Reminder App](https://github.com/Sumanakhan008/personal-notes-reminder-app) | A tidy space for notes, tasks, and reminders | Planned |
-| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/student-attendance-management-system) | Student records, attendance marking, and summaries | Planned |
+| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/Sumanakhan008/tree/main/projects/student-attendance-management-system) | Student records, attendance marking, and summaries | Planned |
 
 ## 🌱 What I'm focusing on
 
