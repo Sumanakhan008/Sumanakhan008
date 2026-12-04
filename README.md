@@ -51,7 +51,7 @@ Each project now has a working browser-based front-end MVP. Open a repository to
 | 07 | [Online Grocery Shopping App](https://github.com/Sumanakhan008/online-grocery-shopping-app) | A product catalogue, shopping cart, and demo checkout | Front-end MVP |
 | 08 | [Online Quiz Application](https://github.com/Sumanakhan008/online-quiz-application) | Interactive quizzes with scoring and feedback | Front-end MVP |
 | 09 | [Personal Notes & Reminder App](https://github.com/Sumanakhan008/personal-notes-reminder-app) | A tidy space for notes, tasks, and reminders | Front-end MVP |
-| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/Sumanakhan008/tree/main/projects/student-attendance-management-system) | Student records, attendance marking, and summaries | Front-end MVP |
+| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/student-attendance-management-system) | Student records, attendance marking, and summaries | Front-end MVP |
 
 ## 🌱 What I'm focusing on
 
@@ -67,4 +67,5 @@ Want to connect or share feedback? [Send me an email](mailto:sujitkhan175@gmail.
 <div align="center">
   <sub>✨ Learning in public · building with curiosity · one project at a time ✨</sub>
 </div>
+
 
