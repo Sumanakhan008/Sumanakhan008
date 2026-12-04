@@ -36,22 +36,22 @@ I'm a second-year BCA (Hons) student at Brainware University, exploring how thou
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
-## 🚀 Project roadmap
+## 🚀 Projects in progress
 
-These are planned learning projects. Each repository will grow as I design, build, and document the application.
+Each project now has a working browser-based front-end MVP. Open a repository to see its features, tech stack, setup steps, and current scope.
 
-| # | Project | What I'm aiming to build | Status |
+| # | Project | What the MVP includes | Status |
 |---:|---|---|---|
-| 01 | [Digital Wallet Application](https://github.com/Sumanakhan008/digital-wallet-application) | A safe demo wallet with balance and transaction tracking | Planned |
-| 02 | [Expense Tracker Application](https://github.com/Sumanakhan008/expense-tracker-application) | A simple way to record spending and understand budgets | Planned |
-| 03 | [Fitness Tracker App](https://github.com/Sumanakhan008/fitness-tracker-app) | A place to log workouts, activity, and personal goals | Planned |
-| 04 | [Hospital Appointment Booking System](https://github.com/Sumanakhan008/hospital-appointment-booking-system) | A booking flow for appointments and available time slots | Planned |
-| 05 | [Library Management System](https://github.com/Sumanakhan008/library-management-system) | Tools for tracking books, members, loans, and returns | Planned |
-| 06 | [Medical Store Management App](https://github.com/Sumanakhan008/medical-store-management-app) | Inventory and sales tracking for a learning project | Planned |
-| 07 | [Online Grocery Shopping App](https://github.com/Sumanakhan008/online-grocery-shopping-app) | A product catalogue, shopping cart, and demo checkout | Planned |
-| 08 | [Online Quiz Application](https://github.com/Sumanakhan008/online-quiz-application) | Interactive quizzes with scoring and feedback | Planned |
-| 09 | [Personal Notes & Reminder App](https://github.com/Sumanakhan008/personal-notes-reminder-app) | A tidy space for notes, tasks, and reminders | Planned |
-| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/Sumanakhan008/tree/main/projects/student-attendance-management-system) | Student records, attendance marking, and summaries | Planned |
+| 01 | [Digital Wallet Application](https://github.com/Sumanakhan008/digital-wallet-application) | A safe demo wallet with balance and transaction tracking | Front-end MVP |
+| 02 | [Expense Tracker Application](https://github.com/Sumanakhan008/expense-tracker-application) | A simple way to record spending and understand budgets | Front-end MVP |
+| 03 | [Fitness Tracker App](https://github.com/Sumanakhan008/fitness-tracker-app) | A place to log workouts, activity, and personal goals | Front-end MVP |
+| 04 | [Hospital Appointment Booking System](https://github.com/Sumanakhan008/hospital-appointment-booking-system) | A booking flow for appointments and available time slots | Front-end MVP |
+| 05 | [Library Management System](https://github.com/Sumanakhan008/library-management-system) | Tools for tracking books, members, loans, and returns | Front-end MVP |
+| 06 | [Medical Store Management App](https://github.com/Sumanakhan008/medical-store-management-app) | Inventory and sales tracking for a learning project | Front-end MVP |
+| 07 | [Online Grocery Shopping App](https://github.com/Sumanakhan008/online-grocery-shopping-app) | A product catalogue, shopping cart, and demo checkout | Front-end MVP |
+| 08 | [Online Quiz Application](https://github.com/Sumanakhan008/online-quiz-application) | Interactive quizzes with scoring and feedback | Front-end MVP |
+| 09 | [Personal Notes & Reminder App](https://github.com/Sumanakhan008/personal-notes-reminder-app) | A tidy space for notes, tasks, and reminders | Front-end MVP |
+| 10 | [Student Attendance Management System](https://github.com/Sumanakhan008/Sumanakhan008/tree/main/projects/student-attendance-management-system) | Student records, attendance marking, and summaries | Front-end MVP |
 
 ## 🌱 What I'm focusing on
 
@@ -67,3 +67,4 @@ Want to connect or share feedback? [Send me an email](mailto:sujitkhan175@gmail.
 <div align="center">
   <sub>✨ Learning in public · building with curiosity · one project at a time ✨</sub>
 </div>
+
